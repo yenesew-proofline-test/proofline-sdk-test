@@ -1,2 +1,2 @@
 # proofline-sdk-test
-test change for PR
+Testing automated code reviews with Proofline.
